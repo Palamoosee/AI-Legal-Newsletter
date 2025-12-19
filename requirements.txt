@@ -1,0 +1,10 @@
+Flask==2.3.0
+Flask-SQLAlchemy==3.0.5
+Flask-CORS==4.0.0
+feedparser==6.0.10
+python-dotenv==1.0.0
+Flask-Mail==0.9.1
+APScheduler==3.10.1
+requests==2.31.0
+Gunicorn==21.2.0
+psycopg2-binary==2.9.9
